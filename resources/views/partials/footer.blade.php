@@ -1,0 +1,5 @@
+<footer class="footer construction-footer"><div class="construction-footer-inner">
+    <div>@include('partials.brand')<p>Residential and commercial construction in Sri Lanka.</p></div>@include('partials.nav', ['class' => 'footer-links', 'label' => 'Footer'])
+    <address>No. 629, Halloluwa Road, Peradaniya<br /><a href="tel:+94717316892">+94 71 731 6892</a><br /><a href="mailto:info@muthukudaconstruction.lk">info@muthukudaconstruction.lk</a>
+    <div class="construction-social"><a href="https://www.facebook.com/ASKMuthukudaarachchi" aria-label="Facebook">@include('partials.icon', ['icon' => 'facebook', 'size' => 20])</a><a href="https://www.instagram.com/explore/locations/1079233842270985/muthukuda-engineering-construction-pvt-ltd/" aria-label="Instagram">@include('partials.icon', ['icon' => 'instagram', 'size' => 20])</a></div></address>
+    </div><div class="footer-bottom">2025 © All Rights Reserved | Muthukuda Constructions | Designed &amp; Developed by Silicon Radon Networks (Pvt) Ltd.</div></footer>

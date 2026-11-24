@@ -1,0 +1,1 @@
+<a class="brand construction-brand" href="{{ route('home') }}"><span class="brand-symbol"><img src="{{ asset('mark.png') }}" alt="" /></span><span>Muthukuda<small>ENGINEERING &amp; CONSTRUCTION</small></span></a>
